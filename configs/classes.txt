@@ -1,0 +1,9 @@
+# Put one class per line here if labels are not inferable from train.csv.
+# Example:
+# jab
+# cross
+# hook
+# uppercut
+# defense
+# footwork
+
